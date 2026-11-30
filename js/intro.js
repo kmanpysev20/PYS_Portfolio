@@ -60,13 +60,15 @@ $(function () {
 
   // 04. horizontal > imgBoxes
   let list = gsap.utils.toArray('.horizontal ul li');
+  gsap.set('.horizontal ul', { width: (list.length * 75) + '%' });
   let scrollEvent = gsap.to(list, {
     xPercent : - 100 * (list.length - 1),
     ease : 'none',
     scrollTrigger : {
       trigger : '.horizontal',
       start : "center center",
-      end : '300%',
+      end : () => ((list.length - 1) * 60) + '%',
+      invalidateOnRefresh: true,
       pin : true,
       scrub : 1,
       // markers : true,
@@ -84,7 +86,7 @@ $(function () {
         // markers : true,
       }
     })
-    .fromTo(imgBoxes, {transform:'scale(1)',ease : 'none ', duration : '1', filter: "brightness(1)"}, {transform:'scale(1.2)',ease : 'none ', duration : '1', filter: "brightness(2)"}, 0)
+    .fromTo(imgBoxes, {transform:'scale(1)',ease : 'none ', duration : '1'}, {transform:'scale(1.2)',ease : 'none ', duration : '1'}, 0)
   })
 
   // 05. final > textBox

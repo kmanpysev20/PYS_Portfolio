@@ -172,6 +172,13 @@ footer .brand-image img{width:140px;max-height:44px}
 .chat-screens figure:first-child{width:min(100%,390px);justify-self:center}
 .chat-screens figure:last-child{width:100%}
 
+.dashboard-screens,.revenue-screen{grid-template-columns:minmax(0,1fr)}
+.revenue-screen figure{width:min(100%,390px);justify-self:center}
+.feature-result{margin-top:22px;padding:18px 20px;border-left:3px solid #85a93d;background:#edf1e7;border-radius:0 8px 8px 0}
+.feature-result h4{font-size:14px;margin:0 0 7px;color:#3b5540}
+.feature-result p{font-size:15px;line-height:1.85;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:600px){.dashboard-screens img{max-width:100%}.feature-result{padding:16px}.feature-result p{font-size:14px}}
+
 .app-preview .app-trio{display:grid;grid-template-columns:1.5fr 1fr 1fr;align-items:center;gap:18px;width:100%;height:100%;min-width:0}
 .app-trio-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-width:0;height:100%}
 .app-trio-item img{display:block;width:auto;max-width:100%;max-height:calc(100% - 32px);height:auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 24px #26332f20}
@@ -192,3 +199,29 @@ footer .brand-image img{width:140px;max-height:44px}
   .project:hover .project-image>img,.project:hover .project-cover,.project:hover .app-trio,
   .project:focus-visible .project-image>img,.project:focus-visible .project-cover,.project:focus-visible .app-trio{transform:none}
 }
+
+.project-image.platform-preview-card{padding:26px;background:#e0e5ed}
+.platform-preview{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:18px;align-items:center;width:100%;height:100%;min-width:0;transition:transform .5s ease}
+.platform-preview img{display:block;width:100%;max-height:100%;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 25px #181a1920}
+@media(hover:hover) and (pointer:fine){.project:hover .platform-preview{transform:scale(1.035)}}
+.project:focus-visible .platform-preview{transform:scale(1.035)}
+@media(max-width:600px){.project-image.platform-preview-card{padding:20px 16px 38px}.platform-preview{gap:12px}}
+@media(max-width:340px){.platform-preview{gap:8px}}
+@media(prefers-reduced-motion:reduce){.project:hover .platform-preview,.project:focus-visible .platform-preview{transform:none}}
+
+.project-image.paired-preview-card{padding:26px;background:#e3e8e5}
+.paired-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center;width:100%;height:100%;min-width:0;transition:transform .5s ease}
+.paired-preview img{width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:6px;box-shadow:0 10px 24px #26332f18}
+@media(hover:hover) and (pointer:fine){.project:hover .paired-preview{transform:scale(1.035)}}
+.project:focus-visible .paired-preview{transform:scale(1.035)}
+@media(max-width:600px){.project-image.paired-preview-card{padding:20px 16px 38px}.paired-preview{gap:10px}}
+@media(prefers-reduced-motion:reduce){.project:hover .paired-preview,.project:focus-visible .paired-preview{transform:none}}
+
+.builder-dialog-screen{grid-template-columns:minmax(0,1fr)}
+.builder-dialog-screen figure{width:min(100%,640px);justify-self:center}
+@media(max-width:600px){.builder-dialog-screen img{max-width:100%}}
+
+/* Seven brands, with the duplicate group kept identical for a seamless loop. */
+.marquee-group{width:max(90vw,1600px)}
+.marquee-track{animation-duration:38s}
+@media(max-width:800px){.marquee-group{width:1440px}.marquee-track{animation-duration:34s}}

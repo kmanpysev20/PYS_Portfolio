@@ -546,3 +546,69 @@
 @media (max-width: 600px) {
   .intro section.visual > img { object-position: 70% center; }
 }
+
+
+/* Keep the added dashboard and report screenshots within the intro viewport. */
+.intro section.horizontal .inner ul li.gallery-addon img {
+  max-height: 70vh;
+  object-fit: contain;
+  object-position: left center;
+}
+
+
+/* Mirror only the second concept section: the right-hand image leads. */
+@media (min-width: 714px) {
+  .intro section.concept.concept-reverse .inner ul li:nth-of-type(1) {
+    margin-bottom: -40rem;
+  }
+  .intro section.concept.concept-reverse .inner ul li:nth-of-type(3) {
+    margin-bottom: 40rem;
+  }
+}
+
+
+/* Showcase all three app home screens as one horizontal-gallery item. */
+.intro section.horizontal .intro-app-previews {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(8px, 1.5vw, 24px);
+  width: 70%;
+  max-height: 70vh;
+}
+.intro section.horizontal .inner ul li .intro-app-previews img {
+  width: 100%;
+  height: auto;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: clamp(4px, 1vw, 14px);
+}
+
+
+/* Match the main workflow card: issue sheet and notification side by side. */
+.intro .intro-workflow-previews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(8px, 1.4vw, 22px);
+  padding: clamp(12px, 2vw, 28px);
+  background: #e3e8e5;
+  border-radius: 2rem;
+  box-sizing: border-box;
+}
+.intro section.concept .intro-workflow-previews { width: 100%; }
+.intro section.horizontal .intro-workflow-previews { width: 70%; }
+.intro section.concept .inner ul li .intro-workflow-previews img,
+.intro section.horizontal .inner ul li .intro-workflow-previews img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 6px;
+  filter: brightness(100%);
+}
+
+
+/* Gallery screenshots retain their original contrast throughout the scroll. */
+.intro section.horizontal .inner ul li.imgBoxes img { filter: none; }

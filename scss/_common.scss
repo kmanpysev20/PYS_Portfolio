@@ -233,7 +233,7 @@ select::-ms-expand {
     display: inline-block;
     width: 3rem;
     height: 3rem;
-    background: url("../imges/ic-right.png") no-repeat center/contain;
+    background: url("../images/ic-right.png") no-repeat center/contain;
   }
   &::after {
     display: none;
@@ -247,7 +247,7 @@ select::-ms-expand {
     display: inline-block;
     width: 3rem;
     height: 3rem;
-    background: url("../imges/ic-left.png") no-repeat center/contain;
+    background: url("../images/ic-left.png") no-repeat center/contain;
   }
   &::after {
     display: none;
@@ -276,16 +276,16 @@ select::-ms-expand {
       display: inline-block;
       padding: 1rem;
       &.ic-html {
-        background: url("../imges/ic-html.svg") no-repeat center/contain;
+        background: url("../images/ic-html.svg") no-repeat center/contain;
       }
       &.ic-scss {
-        background: url("../imges/ic-scss.png") no-repeat center/contain;
+        background: url("../images/ic-scss.png") no-repeat center/contain;
       }
       &.ic-js {
-        background: url("../imges/ic-js.svg") no-repeat center/contain;
+        background: url("../images/ic-js.svg") no-repeat center/contain;
       }
       &.ic-react {
-        background: url("../imges/ic-react.svg") no-repeat center/contain;
+        background: url("../images/ic-react.svg") no-repeat center/contain;
       }
     }
     .txt {
@@ -315,7 +315,7 @@ select::-ms-expand {
 }
 
 .bg-brown {
-  background: url("../imges/img-gs.png") 50% center/contain no-repeat !important;
+  background: url("../images/img-gs.png") 50% center/contain no-repeat !important;
   padding-top: 50% !important;
   background-attachment: fixed !important;
 }

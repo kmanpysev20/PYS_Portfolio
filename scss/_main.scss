@@ -225,7 +225,7 @@
             display : block;
             width: 3rem;
             height: 4rem;
-            background : url('../imges/ic-arrows.png') no-repeat center/cover;
+            background : url('../images/ic-arrows.png') no-repeat center/cover;
             margin : 4rem 0;
         }
         .tit-sub {
@@ -397,7 +397,7 @@
             width: 2rem;
             height: 2rem;
             // transform: rotate(180deg);
-            background: url('../imges/logo-ys.png') no-repeat center/contain;
+            background: url('../images/logo-ys.png') no-repeat center/contain;
         }
         &.is-active {
             transition: all 1s ease-in-out;
@@ -408,7 +408,7 @@
         width: 2rem;
         height: 2rem;
         transform: rotate(180deg);
-        background: url('../imges/ic-down.png') no-repeat center/contain;
+        background: url('../images/ic-down.png') no-repeat center/contain;
     }    
 }
 
