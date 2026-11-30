@@ -534,3 +534,15 @@
   .intro-outro .outro-description br { display: none; }
   .intro-outro .outro-link { max-width: 100%; padding: 14px 25px; }
 }
+
+
+/* Development and AI hero artwork; preserve the scroll animation. */
+.intro section.visual > img {
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(85%);
+}
+.intro section.visual h1 { z-index: 1; }
+@media (max-width: 600px) {
+  .intro section.visual > img { object-position: 70% center; }
+}

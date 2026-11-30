@@ -145,3 +145,50 @@ footer .brand-image img{width:140px;max-height:44px}
 .contact .contact-email.is-copied{background:#edf5df;border-color:#85a93d}
 .contact-email .email-action{min-width:62px;text-align:center}
 @media(max-width:600px){.contact .contact-email{flex-wrap:wrap}.contact-email .email-action{display:block;margin-left:40px;text-align:left}}
+
+/* Feature-by-feature app case study within the existing project dialog. */
+.dialog-details{padding:0 40px;min-width:0}
+.feature-section{border-top:1px solid var(--line);padding:34px 0;min-width:0}
+.feature-label{font-size:11px;letter-spacing:.1em;color:#526344;margin-bottom:12px}
+.feature-section h3,.implementation-section>h3{font-size:25px;line-height:1.4;letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere}
+.feature-description{color:var(--muted);font-size:16px;line-height:1.9;margin-top:14px;word-break:keep-all;overflow-wrap:anywhere}
+.feature-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px;align-items:start}
+.feature-gallery figure{margin:0;min-width:0;background:#edf0ed;padding:12px;border:1px solid #e0e5de;border-radius:14px}
+.feature-gallery img{width:100%;height:auto;border-radius:6px;background:#fff}
+.feature-gallery figcaption{font-size:12px;color:var(--muted);line-height:1.7;padding:12px 3px 2px;overflow-wrap:anywhere}
+.app-mains figure:first-child{grid-column:1/-1}
+.app-mains figure:not(:first-child) img{max-width:320px;margin:auto}
+.single-mobile{grid-template-columns:minmax(0,1fr)}
+.single-mobile figure{width:min(100%,390px);margin:0 auto}
+.chat-screens{grid-template-columns:minmax(0,1fr)}
+.implementation-section{padding:32px;border:1px solid #dce3d5;background:#edf1e7;border-radius:14px;margin:4px 0 10px}
+.implementation-section article{padding-top:22px;margin-top:22px;border-top:1px solid #d4dccd}
+.implementation-section h4{font-size:16px;line-height:1.6;margin:0 0 8px;word-break:keep-all;overflow-wrap:anywhere}
+.implementation-section article p{font-size:15px;color:var(--muted);line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:600px){.dialog-details{padding:0 18px}.feature-section{padding:26px 0}.feature-section h3,.implementation-section>h3{font-size:22px}.feature-gallery{gap:16px;grid-template-columns:minmax(0,1fr)}.app-mains figure:first-child{grid-column:auto}.feature-gallery figure{padding:10px}.implementation-section{padding:20px}.feature-gallery img{max-width:340px;margin:auto}}
+
+.project-image.app-preview{background:#dce8e4;padding:28px}
+.project-image.app-preview>img{height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:8px}
+.chat-screens figure:first-child{width:min(100%,390px);justify-self:center}
+.chat-screens figure:last-child{width:100%}
+
+.app-preview .app-trio{display:grid;grid-template-columns:1.5fr 1fr 1fr;align-items:center;gap:18px;width:100%;height:100%;min-width:0}
+.app-trio-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-width:0;height:100%}
+.app-trio-item img{display:block;width:auto;max-width:100%;max-height:calc(100% - 32px);height:auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 24px #26332f20}
+.app-trio-item>span{font-size:12px;font-weight:700;letter-spacing:.02em;color:#3b554e;line-height:1.4}
+@media(max-width:600px){.project-image.app-preview{padding:20px 16px 32px}.app-preview .app-trio{gap:10px}.app-trio-item{gap:9px}.app-trio-item>span{font-size:11px}.app-trio-item img{max-height:calc(100% - 28px)}}
+@media(max-width:340px){.project-image.app-preview{padding:16px 12px 38px}.app-preview .app-trio{gap:7px}.app-trio-item>span{font-size:10px}}
+
+/* Apply the same interaction to images, editorial covers and app collages. */
+.project-cover,.app-trio{transition:transform .5s ease}
+.project .open-mark{transition:background .25s ease,color .25s ease,box-shadow .25s ease}
+@media(hover:hover) and (pointer:fine){
+  .project:hover .project-cover,.project:hover .app-trio{transform:scale(1.035)}
+  .project:hover .open-mark{background:var(--lime);color:var(--ink);box-shadow:0 3px 14px #181a191a}
+}
+.project:focus-visible .project-image>img,.project:focus-visible .project-cover,.project:focus-visible .app-trio{transform:scale(1.035)}
+.project:focus-visible .open-mark{background:var(--lime);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){
+  .project:hover .project-image>img,.project:hover .project-cover,.project:hover .app-trio,
+  .project:focus-visible .project-image>img,.project:focus-visible .project-cover,.project:focus-visible .app-trio{transform:none}
+}

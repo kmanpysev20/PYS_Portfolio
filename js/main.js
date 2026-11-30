@@ -1,25 +1,4 @@
 const projects = {
-  "ai": {
-    "id": "ai",
-    "title": "HiddenTag AI Report",
-    "category": "FRONTEND · AI REPORT",
-    "filter": "frontend",
-    "period": "2026.05 — 2026.06",
-    "company": "CK&B",
-    "visual": "DATA INTO INSIGHT.",
-    "label": "HiddenTag / AI Report",
-    "description": "기존 서비스의 보고 기능에 AI Report를 적용하기 위한 화면 개발과 서비스 개선을 맡았습니다.",
-    "tasks": [
-      "AI Report 기능 적용을 위한 화면 개발",
-      "기존 서비스의 보고 화면 및 사용자 흐름 개선"
-    ],
-    "outcome": "AI 기반 Report 기능 적용을 통해 기존 서비스 기능을 확장하고 데이터 분석·보고 업무의 효율 개선에 기여했습니다.",
-    "tags": [
-      "프론트엔드",
-      "AI Report",
-      "데이터 UI"
-    ]
-  },
   "qa": {
     "id": "qa",
     "title": "웹 체크리스트 QA 자동화",
@@ -41,24 +20,25 @@ const projects = {
       "QA 자동화"
     ]
   },
-  "builder": {
-    "id": "builder",
-    "title": "디자이너 랜딩페이지 생성기",
-    "category": "INTERNAL TOOL · PRODUCTIVITY",
-    "filter": "automation",
-    "period": "2026.07",
+  "ai": {
+    "id": "ai",
+    "title": "HiddenTag AI Report",
+    "category": "FRONTEND · AI REPORT",
+    "filter": "frontend",
+    "period": "2026.05 — 2026.06",
     "company": "CK&B",
-    "visual": "DESIGN. PREVIEW. EXPORT.",
-    "label": "Landing Page Builder",
-    "description": "디자이너가 개발 툴 없이 작업하고, 즉시 확인한 뒤 산출물을 생성할 수 있는 제작 도구입니다.",
+    "visual": "DATA INTO INSIGHT.",
+    "label": "HiddenTag / AI Report",
+    "description": "기존 서비스의 보고 기능에 AI Report를 적용하기 위한 화면 개발과 서비스 개선을 맡았습니다.",
     "tasks": [
-      "디자이너용 랜딩페이지 제작 도구 개발",
-      "작업 결과 즉시 확인 및 산출물 생성 흐름 구현"
+      "AI Report 기능 적용을 위한 화면 개발",
+      "기존 서비스의 보고 화면 및 사용자 흐름 개선"
     ],
-    "outcome": "개발 의존도 감소와 산출 방식 일원화. 업무시간 50% 단축, 연간 450만원 인건비 절감.",
+    "outcome": "AI 기반 Report 기능 적용을 통해 기존 서비스 기능을 확장하고 데이터 분석·보고 업무의 효율 개선에 기여했습니다.",
     "tags": [
-      "제작 도구",
-      "업무 효율화"
+      "프론트엔드",
+      "AI Report",
+      "데이터 UI"
     ]
   },
   "workflow": {
@@ -80,6 +60,26 @@ const projects = {
       "Google Sheets",
       "네이버웍스",
       "업무 자동화"
+    ]
+  },
+  "builder": {
+    "id": "builder",
+    "title": "디자이너 랜딩페이지 생성기",
+    "category": "INTERNAL TOOL · PRODUCTIVITY",
+    "filter": "automation",
+    "period": "2026.07",
+    "company": "CK&B",
+    "visual": "DESIGN. PREVIEW. EXPORT.",
+    "label": "Landing Page Builder",
+    "description": "디자이너가 개발 툴 없이 작업하고, 즉시 확인한 뒤 산출물을 생성할 수 있는 제작 도구입니다.",
+    "tasks": [
+      "디자이너용 랜딩페이지 제작 도구 개발",
+      "작업 결과 즉시 확인 및 산출물 생성 흐름 구현"
+    ],
+    "outcome": "개발 의존도 감소와 산출 방식 일원화. 업무시간 50% 단축, 연간 450만원 인건비 절감.",
+    "tags": [
+      "제작 도구",
+      "업무 효율화"
     ]
   },
   "eye": {
@@ -127,6 +127,122 @@ const projects = {
       "데이터 시각화",
       "운영"
     ]
+  },
+  "hiddentag-apps": {
+    "id": "hiddentag-apps",
+    "title": "HiddenTag 3종 앱 개발 및 운영",
+    "category": "FRONTEND · APP DEVELOPMENT",
+    "filter": "frontend",
+    "period": "2024.05 — 상시",
+    "company": "CK&B",
+    "visual": "THREE APPS. ONE EXPERIENCE.",
+    "label": "HiddenTag / COP / Global",
+    "description": "HiddenTag / HiddenTag COP / HiddenTag Global 3종 앱의 웹뷰 기반 화면과 신규 기능을 개발·운영했습니다. 앱 메인 UI부터 포인트·리워드, 사진 기반 AI 게시글 초안 작성, 실시간 채팅까지 사용자 흐름을 연결했습니다.",
+    "tasks": [
+      "HiddenTag · COP · Global 앱 메인 화면 개발 및 UI/UX 리뉴얼",
+      "Global 앱 포인트·레벨·출석체크·활동 내역 화면 및 API 데이터 바인딩",
+      "사진 첨부와 AI 초안 작성 옵션을 연결한 거래 게시글 작성 UI 구현",
+      "실시간 채팅 UI, 텍스트·이미지 메시지 표시 및 대화 이력 연동",
+      "다국어 대응 및 iOS·Android 웹뷰 브리지 연동",
+      "전체 앱 테스트 및 버그픽스"
+    ],
+    "outcome": "3종 앱 기능 고도화 및 안정적인 서비스 운영. Global 앱 포인트 신규 기능 개발 및 서비스 런칭. 전체 앱 QA 및 버그픽스를 통한 서비스 안정성 개선.",
+    "tags": [
+      "웹뷰",
+      "앱 개발 · 운영",
+      "UI/UX 리뉴얼",
+      "다국어",
+      "QA · 버그픽스"
+    ],
+    "development": [
+      {
+        "title": "데이터가 반영되는 사용자 화면",
+        "body": "JavaScript·jQuery 기반 화면에서 API 응답을 사용자 정보·보유 포인트·출석 상태에 바인딩했습니다. 현재 레벨·누적 포인트·레벨업에 필요한 포인트를 연동해 표시하고, 미션·쿠폰·포인트 내역을 탭으로 구성했습니다."
+      },
+      {
+        "title": "실시간 대화를 연결하는 프론트엔드",
+        "body": "SockJS·STOMP 기반 메시지 구독과 전송을 UI에 연결했습니다. 기존 대화 이력을 불러오고, 발신·수신 말풍선과 날짜 구분, 이미지 메시지 및 하단 스크롤 처리를 구현했습니다."
+      },
+      {
+        "title": "모바일 환경과 다국어 대응",
+        "body": "iOS·Android별 MobileBridge를 활용해 앱 화면 이동과 이미지 미리보기를 연결했습니다. 언어별 리소스로 문구와 플레이스홀더를 적용하고, 다양한 화면 크기에 맞는 반응형 레이아웃을 구성했습니다."
+      }
+    ],
+    "features": [
+      {
+        "title": "앱마다 다른 메인 경험",
+        "label": "HiddenTag / COP / Global",
+        "body": "HiddenTag의 정품 인증 진입 화면, COP의 인증 현황·브랜드 중심 화면, Global의 인증·커뮤니티 중심 화면을 각 서비스의 사용 흐름에 맞춰 구성했습니다.",
+        "layout": "app-mains",
+        "screens": [
+          {
+            "file": "hiddentag-main.png",
+            "caption": "HiddenTag · 정품 인증 중심 메인",
+            "src": "../images/hiddentag-apps/hiddentag-main.png"
+          },
+          {
+            "file": "cop-main.png",
+            "caption": "HiddenTag COP · 인증 현황과 브랜드",
+            "src": "../images/hiddentag-apps/cop-main.png"
+          },
+          {
+            "file": "global-main.png",
+            "caption": "HiddenTag Global · 인증과 커뮤니티",
+            "src": "../images/hiddentag-apps/global-main.png"
+          }
+        ]
+      },
+      {
+        "title": "포인트를 확인하고, 활동을 이어가도록",
+        "label": "POINTS & REWARDS",
+        "body": "마이페이지의 포인트·레벨 진행률, 출석체크, 미션·쿠폰·포인트 내역을 구성했습니다. HT 포인트·룰렛·응모·포인트 랭킹으로 이어지는 진입 UI와 함께 Global 앱의 포인트 기능 출시를 지원했습니다.",
+        "layout": "mobile-pair",
+        "screens": [
+          {
+            "file": "points-mypage.png",
+            "caption": "포인트·레벨·출석체크 마이페이지",
+            "src": "../images/hiddentag-apps/points-mypage.png"
+          },
+          {
+            "file": "points-menu.png",
+            "caption": "HT 포인트 · 룰렛 · 응모 · 랭킹",
+            "src": "../images/hiddentag-apps/points-menu.png"
+          }
+        ]
+      },
+      {
+        "title": "사진에서 시작하는 AI 초안 작성",
+        "label": "AI-ASSISTED WRITING",
+        "body": "거래 글 작성 화면에 사진 첨부와 정품 인증, AI 초안 작성 옵션을 배치했습니다. 사진을 바탕으로 AI가 글 초안을 작성하고, 사용자가 다음 단계에서 내용을 확인·수정할 수 있는 프론트엔드 흐름입니다.",
+        "layout": "single-mobile",
+        "screens": [
+          {
+            "file": "ai-draft.png",
+            "caption": "사진 첨부 · 정품 인증 · AI 초안 작성 옵션",
+            "src": "../images/hiddentag-apps/ai-draft.png"
+          }
+        ]
+      },
+      {
+        "title": "텍스트와 사진을 주고받는 실시간 채팅",
+        "label": "REALTIME CHAT",
+        "body": "대화 이력과 실시간 메시지를 하나의 화면에 표시하고, 발신·수신 메시지와 날짜·시간을 구분했습니다. 텍스트 입력, 이미지 메시지, 이미지 미리보기와 스크롤 처리를 통해 앱 안에서 대화를 이어가도록 구성했습니다.",
+        "layout": "chat-screens",
+        "screens": [
+          {
+            "file": "chat-list.png",
+            "caption": "개인 대화·거래 대화 목록",
+            "src": "../images/hiddentag-apps/chat-list.png"
+          },
+          {
+            "file": "chat-main.png",
+            "caption": "실시간 대화 · 날짜·시간별 메시지 표시",
+            "src": "../images/hiddentag-apps/chat-main.png"
+          }
+        ]
+      }
+    ],
+    "coverImage": "../images/hiddentag-apps/global-main.png"
   },
   "kb": {
     "id": "kb",
@@ -242,15 +358,75 @@ Object.values(projects).forEach((project, index) => {
   button.className = 'project';
   button.dataset.project = project.id;
   button.dataset.category = project.filter;
-  const visual = project.image
-    ? `<img src="../imges/${project.image}" alt="${project.title} 화면" loading="lazy">`
+  const cardImage = project.coverImage || (project.image ? `../imges/${project.image}` : null);
+  const appScreens = project.id === 'hiddentag-apps' ? project.features[0].screens : null;
+  const visual = appScreens
+    ? `<div class="app-trio">${appScreens.map((screen, i) => `<div class="app-trio-item"><img src="${screen.src}" alt="${screen.caption}" loading="lazy"><span>${['HiddenTag', 'COP', 'Global'][i]}</span></div>`).join('')}</div>`
+    : cardImage
+    ? `<img src="${cardImage}" alt="${project.title} 화면" loading="lazy">`
     : `<div class="project-cover cover-${index % 3}"><span>${project.company} / ${project.label}</span><strong>${project.visual}</strong><span class="cover-note">PROJECT OVERVIEW · 이미지 추가 예정</span></div>`;
-  button.innerHTML = `<div class="project-image ${project.image ? 'silver' : 'editorial-cover'}">${visual}<span class="open-mark" aria-hidden="true">+</span></div><div class="project-meta"><span>${project.category}</span><span>${project.company}</span></div><h3>${project.title}</h3><p>${project.period}</p>`;
+  button.innerHTML = `<div class="project-image ${cardImage ? 'silver' : 'editorial-cover'}${project.coverImage ? ' app-preview' : ''}">${visual}<span class="open-mark" aria-hidden="true">+</span></div><div class="project-meta"><span>${project.category}</span><span>${project.company}</span></div><h3>${project.title}</h3><p>${project.period}</p>`;
   list.append(button);
 });
 document.querySelector('#project-count').textContent = Object.keys(projects).length;
 const dialog = document.querySelector('#project-dialog');
 let opener;
+function renderProjectDetails(project) {
+  const container = document.querySelector('#dialog-details');
+  container.replaceChildren();
+  container.hidden = !project.features?.length && !project.development?.length;
+  if (container.hidden) return;
+  for (const feature of project.features || []) {
+    const section = document.createElement('section');
+    section.className = 'feature-section';
+    const label = document.createElement('p');
+    label.className = 'feature-label';
+    label.textContent = feature.label;
+    const title = document.createElement('h3');
+    title.textContent = feature.title;
+    const body = document.createElement('p');
+    body.className = 'feature-description';
+    body.textContent = feature.body;
+    section.append(label, title, body);
+    const gallery = document.createElement('div');
+    gallery.className = 'feature-gallery ' + feature.layout;
+    for (const screen of feature.screens || []) {
+      if (!screen.src) continue;
+      const figure = document.createElement('figure');
+      const image = document.createElement('img');
+      image.src = screen.src;
+      image.alt = screen.caption;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      const caption = document.createElement('figcaption');
+      caption.textContent = screen.caption;
+      figure.append(image, caption);
+      gallery.append(figure);
+    }
+    if (gallery.childElementCount) section.append(gallery);
+    container.append(section);
+  }
+  if (project.development?.length) {
+    const section = document.createElement('section');
+    section.className = 'implementation-section';
+    const label = document.createElement('p');
+    label.className = 'feature-label';
+    label.textContent = 'FRONTEND DEVELOPMENT';
+    const title = document.createElement('h3');
+    title.textContent = '화면 뒤의 구현';
+    section.append(label, title);
+    for (const item of project.development) {
+      const article = document.createElement('article');
+      const heading = document.createElement('h4');
+      heading.textContent = item.title;
+      const body = document.createElement('p');
+      body.textContent = item.body;
+      article.append(heading, body);
+      section.append(article);
+    }
+    container.append(section);
+  }
+}
 list.addEventListener('click', event => {
   const button = event.target.closest('[data-project]');
   if (!button) return;
@@ -266,7 +442,9 @@ list.addEventListener('click', event => {
   image.hidden = !project.image;
   if (project.image) {image.src = '../imges/' + project.image;image.alt = project.title + ' 프로젝트 화면';}
   document.querySelector('#dialog-tags').replaceChildren(...project.tags.map(tag => {const span=document.createElement('span');span.textContent=tag;return span;}));
+  renderProjectDetails(project);
   dialog.showModal();
+  dialog.scrollTop = 0;
   document.body.classList.add('modal-open');
 });
 document.querySelector('.close').addEventListener('click', () => dialog.close());
