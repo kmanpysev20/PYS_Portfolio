@@ -849,8 +849,22 @@ const projects = {
     ]
   }
 };
+const isPublishingPortfolio = document.body.dataset.portfolio === 'publishing';
+const publishingOrder = ['hiddentag-apps', 'kb', 'gs', 'builder', 'sm', 'dillion', 'ab', 'eye', 'platform', 'ai', 'qa', 'workflow'];
+const publishingCopy = {
+  'hiddentag-apps': {category:'PUBLISHING / FRONTEND · APP UI',filter:'publishing frontend',description:'HiddenTag·COP·Global 3종 앱의 웹뷰 화면과 UI/UX 리뉴얼을 수행했습니다. 앱별 메인 화면과 다국어 UI를 구현하고, AI 글쓰기·채팅 등 사용자 기능까지 연결했습니다.'},
+  kb: {category:'PUBLISHING / FRONTEND · FINANCE',description:'금융 서비스의 신규 페이지 제작과 기존 화면 수정·운영을 담당했습니다. 이미지·아이콘과 UI/UX를 수정하고 JavaScript 데이터 바인딩을 함께 수행했습니다.'},
+  gs: {category:'PUBLISHING · SERVICE & PROMOTION',description:'GS에너지 플러스 웹·앱의 신규·기존 화면과 이벤트·프로모션 페이지를 제작했습니다. 서비스 운영 과정의 UI 수정과 버그 대응을 수행했습니다.'},
+  builder: {category:'PUBLISHING TOOL · VISUAL EDITOR',filter:'publishing automation',description:'퍼블리싱 실무의 반복 제작을 줄이기 위해 디자이너용 랜딩페이지 생성기를 개발했습니다. 텍스트·이미지·버튼 편집, 스타일 조정과 미리보기·번역·JSP 산출을 하나의 제작 흐름으로 연결했습니다.'},
+  sm: {category:'PUBLISHING / REACT · APP UI',filter:'publishing frontend'},
+  dillion: {category:'PUBLISHING · RESPONSIVE / SOLO'},
+  ab: {category:'PUBLISHING · RESPONSIVE WEB'}
+};
+const portfolioProjects = isPublishingPortfolio
+  ? Object.fromEntries(publishingOrder.map(id => [id, {...projects[id], ...publishingCopy[id]}]))
+  : projects;
 const list = document.querySelector('#project-list');
-Object.values(projects).forEach((project, index) => {
+Object.values(portfolioProjects).forEach((project, index) => {
   const button = document.createElement('button');
   button.className = 'project';
   button.dataset.project = project.id;
@@ -871,7 +885,7 @@ Object.values(projects).forEach((project, index) => {
   button.innerHTML = `<div class="project-image ${cardImage || platformPreview || pairedPreview ? 'silver' : 'editorial-cover'}${project.coverImage ? ' app-preview' : ''}${platformPreview ? ' platform-preview-card' : ''}${pairedPreview ? ' paired-preview-card' : ''}">${visual}<span class="open-mark" aria-hidden="true">+</span></div><div class="project-meta"><span>${project.category}</span><span>${project.company}</span></div><h3>${project.title}</h3><p>${project.period}</p>`;
   list.append(button);
 });
-document.querySelector('#project-count').textContent = Object.keys(projects).length;
+document.querySelector('#project-count').textContent = Object.keys(portfolioProjects).length;
 const dialog = document.querySelector('#project-dialog');
 let opener;
 function renderProjectDetails(project) {
@@ -943,7 +957,7 @@ function renderProjectDetails(project) {
 list.addEventListener('click', event => {
   const button = event.target.closest('[data-project]');
   if (!button) return;
-  const project = projects[button.dataset.project];
+  const project = portfolioProjects[button.dataset.project];
   opener = button;
   document.querySelector('#dialog-title').textContent = project.title;
   document.querySelector('#dialog-category').textContent = project.category;
