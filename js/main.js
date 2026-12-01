@@ -850,7 +850,7 @@ const projects = {
   }
 };
 const isPublishingPortfolio = document.body.dataset.portfolio === 'publishing';
-const publishingOrder = ['hiddentag-apps', 'kb', 'gs', 'builder', 'sm', 'dillion', 'ab', 'eye', 'platform', 'ai', 'qa', 'workflow'];
+const publishingOrder = ['hiddentag-apps', 'kb', 'gs', 'sm', 'dillion', 'ab', 'builder', 'eye', 'platform', 'ai', 'qa', 'workflow'];
 const portfolioProjects = isPublishingPortfolio
   ? Object.fromEntries(publishingOrder.map(id => [id, projects[id]]))
   : projects;
